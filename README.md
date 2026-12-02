@@ -1,6 +1,6 @@
 # PS4 Astro site
 
-Published on with GitHub Actions on GitHub Pages [<img src="./dist/favicon.svg" alt="Icon" width="16"> PS4 Games](https://ropaolle.github.io/ps4covers/).
+Published on with GitHub Actions on GitHub Pages [<img src="./public/favicon.svg" alt="Icon" width="16"> PS4 Games](https://ropaolle.github.io/ps4covers/).
 
 ```sh
 git clone git@github.com:ropaolle/ps4covers.git
