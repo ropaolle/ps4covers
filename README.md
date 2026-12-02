@@ -35,8 +35,7 @@ Python script som laddar ner omslagsbilder till PS4 spel från PSN. Jag kan anv�
 - Gå till `https://ca.account.sony.com/api/v1/ssocookie`, kopiera `npsso` och lägg in den i scriptet.
 
 ```sh
-mkdir PS4
-cd PS4
+cd cover-download
 python3 -m venv venv
 source venv/bin/activate
 # pip install psnawp requests
